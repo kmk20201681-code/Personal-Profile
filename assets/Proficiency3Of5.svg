@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="70" height="10" viewBox="0 0 70 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Proficiency / 3 of 5">
+<circle id="Level 1" cx="5" cy="5" r="4.5" fill="#505C2E" stroke="#505C2E"/>
+<circle id="Level 2" cx="20" cy="5" r="4.5" fill="#505C2E" stroke="#505C2E"/>
+<circle id="Level 3" cx="35" cy="5" r="4.5" fill="#505C2E" stroke="#505C2E"/>
+<circle id="Level 4" cx="50" cy="5" r="4.5" stroke="#777D68"/>
+<circle id="Level 5" cx="65" cy="5" r="4.5" stroke="#777D68"/>
+</g>
+</svg>
